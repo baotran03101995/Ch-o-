@@ -1,0 +1,6 @@
+{
+  "name": "Be Vui Hoc Chu o - o - o",
+  "description": "Tro choi giao duc giup be lam quen voi cac chu cai o, o, o qua mieu ta am thanh, vong quay va vuon thu thach.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
